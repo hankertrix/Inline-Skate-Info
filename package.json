@@ -24,19 +24,19 @@
 		"telegraf": "^4.16.3"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-netlify": "^7.1.1",
-		"@sveltejs/kit": "^3.5.3",
-		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"@sveltejs/adapter-netlify": "^7.1.2",
+		"@sveltejs/kit": "^3.7.0",
+		"@sveltejs/vite-plugin-svelte": "^7.4.0",
 		"@types/node": "^26.6.12",
 		"@types/qrcode": "^1.5.6",
-		"globals": "^17.15.0",
+		"globals": "^17.15.1",
 		"pagefind": "^1.6.0",
 		"prettier": "^3.10.3",
 		"prettier-plugin-svelte": "^4.2.0",
 		"svelte": "^5.63.0",
-		"svelte-check": "^4.8.1",
+		"svelte-check": "^4.8.2",
 		"typescript": "^6.0.3",
-		"vite": "^8.4.5",
+		"vite": "^8.4.6",
 		"vite-plugin-pagefind": "^1.1.2"
 	}
 }
